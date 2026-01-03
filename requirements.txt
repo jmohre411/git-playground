@@ -1,0 +1,2 @@
+# Optional dev/test requirements
+pytest
