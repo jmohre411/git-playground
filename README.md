@@ -1,6 +1,6 @@
 # Hello World Python Package
 
-A tiny Python package that prints `Hello, World!`.
+A tiny Python package that prints `Hello, World`.
 
 ## Run
 
