@@ -1,6 +1,6 @@
 def greet(name: str = "World") -> str:
     """Return a greeting for name (default: World)."""
-    return f"Hallo, {name}!"
+    return f"Servus, {name}!"
 
 
 def main() -> None:
